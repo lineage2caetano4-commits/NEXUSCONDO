@@ -1,0 +1,6 @@
+{
+  "name": "NEXUSCONDO",
+  "description": "Sistema de portaria inteligente para cadastro de moradores, controle de entregadores e gestão de encomendas integrado com Google Planilhas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
